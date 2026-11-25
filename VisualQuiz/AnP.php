@@ -180,6 +180,41 @@
                 <li><a href='Quiz.php?page=CVVeinsLowerLimb'>Veins of the Lower Limb</a></li>
                 </ul>
             </div>
+            <div class='category'>
+                <h3>Central Nervous System</h3>
+                <ul>
+                <li><a href='Quiz.php?page=CNSVentricles'>Ventricles</a></li>
+                <li><a href='Quiz.php?page=CNSGyriSulci'>Major Gyri and Sulci</a></li>
+                <li><a href='Quiz.php?page=CNSCorticalAreas1'>Cortical Areas Lateral View</a></li>
+                <li><a href='Quiz.php?page=CNSCorticalAreas2'>Cortical Areas Midsagittal View</a></li>
+                <li><a href='Quiz.php?page=CNSWhiteMatterTracts'>White Matter Tracts</a></li>
+                <li><a href='Quiz.php?page=CNSNuclei'>Important Nuclei</a></li>
+                <li><a href='Quiz.php?page=CNSDiencephalonBrainStem1'>Diencephalon and Brain Stem</a></li>
+                <li><a href='Quiz.php?page=CNSDiencephalonBrainStem2'>Diencephalon, Brain Stem, and CN (Lateral)</a></li>
+                <li><a href='Quiz.php?page=CNSDiencephalonBrainStem3'>Diencephalon, Brain Stem, and CN (Dorsal)</a></li>
+                <li><a href='Quiz.php?page=CNSMidbrainNuclei'>Midbrain Nuclei</a></li>
+                <li><a href='Quiz.php?page=CNSPonsNuclei'>Pons Nuclei</a></li>
+                <li><a href='Quiz.php?page=CNSMedullaNuclei'>Medulla Oblongata Nuclei</a></li>
+                <li><a href='Quiz.php?page=CNSCerebellum'>Cerebellum</a></li>
+                <li><a href='Quiz.php?page=CNSCranialNerves'>Cranial Nerves</a></li>
+                </ul>
+            </div>
+            <div class='category'>
+                <h3>Special Senses</h3>
+                <ul>
+                <li><a href='Quiz.php?page=SpecialSensesExternalEye'>External Eye</a></li>
+                <li><a href='Quiz.php?page=SpecialSensesInternalEye'>Internal Eye</a></li>
+                <li><a href='Quiz.php?page=SpecialSensesInternalEyePhoto'>Internal Eye (Photo)</a></li>
+                <li><a href='Quiz.php?page=SpecialSensesInternalEyeAnterior'>Internal Eye (Anterior Segment)</a></li>
+                <li><a href='Quiz.php?page=SpecialSensesExtrinsicEyeMuscles'>Extrinsic Eye Muscles</a></li>
+                <li><a href='Quiz.php?page=SpecialSensesLacrimalApparatus'>Lacrimal Apparatus</a></li>
+                <li><a href='Quiz.php?page=SpecialSensesCompleteEar'>External Ear (Plus Internals)</a></li>
+                <li><a href='Quiz.php?page=SpecialSensesMiddleEar'>Middle Ear</a></li>
+                <li><a href='Quiz.php?page=SpecialSensesMiddleEarMuscles'>Middle Ear Muscles</a></li>
+                <li><a href='Quiz.php?page=SpecialSensesInternalEar'>Internal Ear</a></li>
+                <li><a href='Quiz.php?page=SpecialSensesSpiralOrgan'>Spiral Organ (of Corti)</a></li>
+                </ul>
+            </div>
         </div>
     </div>
     <? include('footer.php'); ?>

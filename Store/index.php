@@ -15,6 +15,7 @@
         <div id="main">
 			<? include('store-menu.php'); ?>
 			<h2>Welcome to the hunimal store!</h2>
+            <p><strong>All items are five dollars off for the 2026 holiday season!</strong></p>
 			<div id='store-items' style='min-width: 700px;'>
                 <div class='item' data-available>
                     <div class='item-data'>
