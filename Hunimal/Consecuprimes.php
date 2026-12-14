@@ -7,7 +7,7 @@
     <? include('generic.php'); ?>
     <!-- Hunimal-specific -->
 	<link rel="stylesheet" href="style/index.css">
-	<script src="script/index.js"></script>
+	<!--<script src="script/index.js"></script>-->
 </head>
 <body>
     <h1>Consecuprimes</h1>

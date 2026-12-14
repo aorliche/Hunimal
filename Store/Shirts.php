@@ -82,7 +82,7 @@
                     <option>Design 5</option>
                     <!--<option>Hat</option>-->
                 </select>
-                Zo to Hun Shirts (Design 5 Only):
+                Zo to Hun Shirts (Design 3 Only):
                 <select class='hunimal-font' id='hunimal-number'>
                     <option class='hunimal-font' value='None'>None</option>
                 </select>
