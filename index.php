@@ -17,6 +17,12 @@
             system that I invented.</p>
             <p>Click the links on the left to check out each of these topics!</p>
 			<big><? include 'latest-post.php'; ?></big>
+            <p><strong>December 23, 2026:</strong></p>
+            <p>
+                <a href='/SuperGopherWorld/'><img src='/image/SuperGopherWorld.png' width='800' style='border: 2px solid blue;'></a>
+            </p>
+            <p>We have created a Super Mario clone using everyone's favorite programming mascots!
+            A level editor is included for making your own campaigns.</p>
             <p><strong>November 19, 2026:</strong></p>
             <p>
                 <a href='/Store/'>

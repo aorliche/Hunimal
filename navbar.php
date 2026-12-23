@@ -10,6 +10,18 @@
         <span class='tooltiptext'>A rogue-like procedurally generated game</span>
     </li>
     <li class='tooltip'>
+        <a href='/SuperGopherWorld/' data-new>Super Gopher World</a>
+        <span class='tooltiptext'>A Super Mario clone with your favorite programming mascots!</span>
+    </li>
+    <li>
+        <ul>
+            <li class="tooltip">
+                <a href="/SuperGopherWorld/?editing=true">SGW Editor</a>
+                <span class="tooltiptext">Create your own Super Gopher World levels.</span>
+            </li>
+        </ul>
+    </li>
+    <li class='tooltip'>
         <a href='/Chess/'>Chess (with Guess)</a>
         <span class='tooltiptext'>Play chess against a weak computer (Stockfish depth 5)</span>
     </li>
@@ -28,7 +40,7 @@
                 <span class="tooltiptext">Create a new visual quiz on the topic of your choice</span>
             </li>
             <li class="tooltip">
-                <a href="/VisualQuiz/AnP.php" data-new>Anatomy and Physiology</a>
+                <a href="/VisualQuiz/AnP.php">Anatomy and Physiology</a>
                 <span class="tooltiptext">Take quizzes from anatomy and physiology topics</span>
             </li>
         </ul>
@@ -91,7 +103,7 @@
                 <span class="tooltiptext">View Hunimal art created by fans of Hunimal</span>
             </li>
             <li class="tooltip">
-                <a href="/Hunimal/Poker.php" data-new>Hunimal Poker</a>
+                <a href="/Hunimal/Poker.php">Hunimal Poker</a>
                 <span class="tooltiptext">Play Texas Hold-Em using David's hunimal deck</span>
             </li>
             <li class="tooltip">
