@@ -19,6 +19,8 @@
     $param = isset($_GET['editing']) ? '?editing=true' : '';
 ?>
 			<iframe src='/super-gopher-world/<?= $param ?>' width=1204 height=606 style='border: none;'></iframe>
+            <br>
+            <p><img src='/super-gopher-world/snes/SNESControls.png'></p>
         </div>
     </div>
     <? include('footer.php'); ?>
